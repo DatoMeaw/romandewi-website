@@ -1,0 +1,10 @@
+# Built copies (docs/ is kept: GitHub Pages serves it)
+dist/
+share-build/
+.demo-build/
+.test-build/
+# Kept on the laptop only
+reference/
+.claude/
+.env*
+node_modules/
